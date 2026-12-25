@@ -27,5 +27,3 @@ data class PrayerDayEntity(
 
 
 
-
-
